@@ -5,4 +5,7 @@ set(CMAKE_CXX_STANDARD_REQUIRED ON)
 add_executable(LeaderRank
         main.cpp
         LeaderRank.h
+        Reader.h
+        Writer.h
+        Converter.h
 )
