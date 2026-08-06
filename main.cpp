@@ -2,11 +2,10 @@
 #include <string>
 #include <iostream>
 #include "LeaderRank.h"
-#define Benchmark
 
 int main(int argc, char* argv[]) {
 #ifdef Benchmark
-  for (std::string dir : {"tests/test3/"}) {
+  for (std::string dir : {"tests/test1/", "tests/test2/", "tests/test3/"}) {
     auto start = std::chrono::steady_clock::now();
     GetLeaderRank(dir + "test.csv", dir + "result.csv", dir);
     auto end = std::chrono::steady_clock::now();
